@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-c7v8s2.pulaucuansite.cfd/sitemap.xml
